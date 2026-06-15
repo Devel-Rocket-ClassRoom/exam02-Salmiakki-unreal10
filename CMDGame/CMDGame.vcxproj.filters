@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="소스 파일\Actor">
+      <UniqueIdentifier>{0d361f1a-ef2a-496d-b88e-5d43dca2db83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Battle">
+      <UniqueIdentifier>{1159bb91-a718-4869-9dfe-a2246e18509c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\UI">
+      <UniqueIdentifier>{3f546d80-15fc-4b9b-a231-91c0a9975f84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Card">
+      <UniqueIdentifier>{37dfbf50-3ece-4073-a3d0-523a9a700450}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Weapons">
+      <UniqueIdentifier>{5e4d0a72-8a7d-4f2c-8780-e97042a21cd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\misc">
+      <UniqueIdentifier>{21288a9b-3059-4433-b236-0040a1e2c77e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\Effect">
+      <UniqueIdentifier>{fcd6f386-accb-4f21-a9ff-c1cd5c42d0b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Move">
+      <UniqueIdentifier>{0151f8e3-ecd0-4f11-a19c-cc2cf7d67e44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Move\MoveSets">
+      <UniqueIdentifier>{bdf04dff-86c6-44f5-abde-261907088977}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\Image">
+      <UniqueIdentifier>{876f1d8f-c12b-49a6-a493-7430c7d785c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Weapons\EnemyWeapons">
+      <UniqueIdentifier>{afecf39c-d6ff-40d4-85c2-2c1282a2de68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Weapons\PlayerWeapons">
+      <UniqueIdentifier>{148d77ab-ef81-4431-a020-b27a91ad0642}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CMDGame.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Actor.cpp">
+      <Filter>소스 파일\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>소스 파일\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="BattleSystem.cpp">
+      <Filter>소스 파일\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="UI.cpp">
+      <Filter>소스 파일\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Card.cpp">
+      <Filter>소스 파일\Card</Filter>
+    </ClCompile>
+    <ClCompile Include="CardPile.cpp">
+      <Filter>소스 파일\Card</Filter>
+    </ClCompile>
+    <ClCompile Include="Moves.cpp">
+      <Filter>소스 파일\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>소스 파일\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Actor.h">
+      <Filter>소스 파일\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>소스 파일\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="UI.h">
+      <Filter>소스 파일\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="AttackMovesList.h">
+      <Filter>소스 파일\Move\MoveSets</Filter>
+    </ClInclude>
+    <ClInclude Include="BuffMovesList.h">
+      <Filter>소스 파일\Move\MoveSets</Filter>
+    </ClInclude>
+    <ClInclude Include="DefenseMovesList.h">
+      <Filter>소스 파일\Move\MoveSets</Filter>
+    </ClInclude>
+    <ClInclude Include="Moves.h">
+      <Filter>소스 파일\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Weapon.h">
+      <Filter>소스 파일\Weapons</Filter>
+    </ClInclude>
+    <ClInclude Include="Card.h">
+      <Filter>소스 파일\Card</Filter>
+    </ClInclude>
+    <ClInclude Include="CardPile.h">
+      <Filter>소스 파일\Card</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleSystem.h">
+      <Filter>소스 파일\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleUtils.h">
+      <Filter>헤더 파일\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyInput.h">
+      <Filter>헤더 파일\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="Screen.h">
+      <Filter>헤더 파일\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect.h">
+      <Filter>헤더 파일\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprites.h">
+      <Filter>헤더 파일\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>소스 파일\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="OneHandedSword.h">
+      <Filter>소스 파일\Weapons\PlayerWeapons</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyData.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CursedSword.h">
+      <Filter>소스 파일\Weapons\PlayerWeapons</Filter>
+    </ClInclude>
+    <ClInclude Include="Position.h">
+      <Filter>헤더 파일\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="CMDGame.h">
+      <Filter>소스 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CursedLance.h">
+      <Filter>소스 파일\Weapons\EnemyWeapons</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram.cd" />
+  </ItemGroup>
+</Project>
